@@ -1,24 +1,25 @@
 {
- "generatedAt": "2026-11-16T19:43:06.775Z",
+ "generatedAt": "2026-11-23T21:33:30.516Z",
  "stores": {
   "toyotapartsdeal": {
-   "checkedAt": "2026-11-16T19:43:06.775Z",
+   "checkedAt": "2026-11-23T21:33:30.516Z",
    "status": "ok"
   },
   "toyotapartsnow": {
    "checkedAt": "2026-11-16T19:43:06.775Z",
-   "status": "ok"
+   "status": "stale",
+   "failed": 1
   },
   "lexuspartsnow": {
-   "checkedAt": "2026-11-16T19:43:06.775Z",
+   "checkedAt": "2026-11-23T21:33:30.516Z",
    "status": "ok"
   },
   "pistondepot": {
-   "checkedAt": "2026-11-16T19:43:06.775Z",
+   "checkedAt": "2026-11-23T21:33:30.516Z",
    "status": "ok"
   },
   "mazdapartsnow": {
-   "checkedAt": "2026-11-16T19:43:06.775Z",
+   "checkedAt": "2026-11-23T21:33:30.516Z",
    "status": "ok"
   },
   "originalmazdaparts": {
